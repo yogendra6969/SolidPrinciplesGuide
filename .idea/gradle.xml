@@ -6,6 +6,25 @@
         <option name="testRunner" value="CHOOSE_PER_TEST" />
         <option name="externalProjectPath" value="$PROJECT_DIR$" />
         <option name="gradleJvm" value="#GRADLE_LOCAL_JAVA_HOME" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$" />
+            <option value="$PROJECT_DIR$/advanced" />
+            <option value="$PROJECT_DIR$/advanced/dip" />
+            <option value="$PROJECT_DIR$/advanced/isp" />
+            <option value="$PROJECT_DIR$/advanced/lsp" />
+            <option value="$PROJECT_DIR$/advanced/ocp" />
+            <option value="$PROJECT_DIR$/advanced/srp" />
+            <option value="$PROJECT_DIR$/app" />
+            <option value="$PROJECT_DIR$/common" />
+            <option value="$PROJECT_DIR$/simple" />
+            <option value="$PROJECT_DIR$/simple/dip" />
+            <option value="$PROJECT_DIR$/simple/isp" />
+            <option value="$PROJECT_DIR$/simple/lsp" />
+            <option value="$PROJECT_DIR$/simple/ocp" />
+            <option value="$PROJECT_DIR$/simple/srp" />
+          </set>
+        </option>
       </GradleProjectSettings>
     </option>
   </component>
